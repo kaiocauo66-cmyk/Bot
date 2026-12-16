@@ -1,12 +1,14 @@
 {
-  "name": "painel-bot",
+  "name": "bot-tickets",
   "version": "1.0.0",
+  "description": "Sistema de Tickets de Suporte",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "discord.js": "^14.19.3",
-    "dotenv": "^16.4.5"
-  }
-}MTU4MjEzMDI5NDY0MTc5MTA2OQ.GxPlf1.7vDHYyZIW4TRRfqgOWS5z1IOEiHRvITLf88cWM
+    "discord.js": "^14.14.1"
+  },
+  "author": "",
+  "license": "MIT"
+}
