@@ -1,7 +1,7 @@
 {
   "name": "bot-tickets",
   "version": "1.0.0",
-  "description": "Sistema de Tickets de Suporte",
+  "description": "Sistema de Tickets",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
