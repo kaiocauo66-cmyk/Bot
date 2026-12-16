@@ -2252,4 +2252,4 @@ client.on('interactionCreate', async (i) => {
   }
 });
 
-client.login(process.env.TOKEN);
+client.login(process.env.TOKEN);MTU4MjEzMDI5NDY0MTc5MTA2OQ.GlUQuX.Tvj0goca4yT2OTfXoe0gRfH-xAEVWTkb7EI4c0
